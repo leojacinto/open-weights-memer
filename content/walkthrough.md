@@ -196,9 +196,9 @@ Merged the LoRA adapter back into BF16 safetensors (`outputs/merged_model/`), co
 
 ---
 
-## What Comes Next (Act IV Idea: ServiceNow Craft Sharing Protocol)
+## Act IV: Closing the Loop with the Craft Sharing Protocol
 
-Once unpacked on your Mac, the natural next step is packaging the real engineering fixes from this lab as human-approved **`CRAFT.md`** records using ServiceNow's open-source **Craft Sharing Protocol (CSP)** ([craftsharingprotocol.org](https://craftsharingprotocol.org/), v0.19) in a GitHub-backed CSP store, then feeding human-approved Crafts into `data/train.jsonl` as a verified training flywheel for **SN-Memer v2**.
+The fixes from this lab are now packaged as human-approved Crafts with ServiceNow's open-source [Craft Sharing Protocol](https://craftsharingprotocol.org/) (CSP, v0.19), in a public GitHub-backed store, [open-weights-memer-crafts](https://github.com/leojacinto/open-weights-memer-crafts). Three Crafts were published from Windows (the 3-slice dataset, the Vertex AI tuned endpoint settings, the zero-secret attachment tool). A fourth was captured and published from a Mac with Claude Code: the Transform Map "Coalesce empty fields" trap, which SN-Memer v1 answered with a confident "Yes!". The four Crafts added 9 rows to the training data (173 in total), and a short delta QLoRA run on the RTX 3080 turned that answer into "No. Do NOT check it". The same data re-tuned on Vertex AI (about $1.38) now serves the live gateway. The two-machine walkthrough is on the [ServiceCraft page](https://perelandra.service-now.com/x_snc_lf_csp_servicecraft.do).
 
 ---
 
