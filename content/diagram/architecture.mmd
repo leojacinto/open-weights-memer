@@ -1,0 +1,12 @@
+flowchart LR
+    DS["Shared 3-Slice Dataset<br/>(164 Train / 16 Val / 10 Unseen)"] --> A1["Act I: RTX 3080 QLoRA<br/>Qwen2.5-Coder-3B ($0)"]
+    A1 --> OL["GGUF Q8_0 (3.3 GB)<br/>Local Ollama: sn-memer"]
+
+    DS -->|"convert_to_vertex.py"| A2["Act II: Vertex AI SFT<br/>gemini-3.5-flash (~$1.30)"]
+    A2 --> VEP["Serverless Tuned Endpoint<br/>locations/us/endpoints/YOUR_ENDPOINT_ID"]
+
+    SN["ServiceNow Incident<br/>(Generate Incident Meme / Skill Kit)"] -->|"Connection Alias (No Hardcoded Keys)"| CR["Cloud Run Gateway<br/>POST /v1/incident-meme ($0 free tier)"]
+    CR -->|"1. Roast + Captions + Scene<br/>(thinkingLevel: MINIMAL)"| VEP
+    CR -->|"2. Cartoon Meme Art"| IMG["Vertex AI<br/>gemini-2.5-flash-image"]
+    IMG -->|"3. Pillow 768px JPEG (~120 KB)"| CR
+    CR -->|"4. GlideSysAttachment + Work Notes"| SN

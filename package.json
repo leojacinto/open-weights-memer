@@ -1,0 +1,15 @@
+{
+    "name": "open-weights-memer",
+    "version": "1.0.0",
+    "description": "SN-Memer Lab walkthrough as a public ServiceNow page (x_snc_lf_ow_memer.do).",
+    "license": "UNLICENSED",
+    "scripts": {
+        "page": "node tools/build-page.mjs",
+        "build": "now-sdk build",
+        "deploy": "now-sdk install --auth <alias>"
+    },
+    "devDependencies": {
+        "@servicenow/sdk": "4.14.4",
+        "marked": "15.0.12"
+    }
+}

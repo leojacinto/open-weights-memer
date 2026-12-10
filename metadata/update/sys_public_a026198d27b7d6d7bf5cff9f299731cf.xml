@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_public">
+    <sys_public action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <page>x_snc_lf_ow_memer</page>
+        <sys_name>x_snc_lf_ow_memer</sys_name>
+        <sys_class_name>sys_public</sys_class_name>
+        <sys_id>a026198d27b7d6d7bf5cff9f299731cf</sys_id>
+        <sys_package display_value="LF OW" source="x_snc_lf_ow">7c1e0b4a5d2f4e8b9a3c6d1f2e8b4a90</sys_package>
+        <sys_scope display_value="LF OW">7c1e0b4a5d2f4e8b9a3c6d1f2e8b4a90</sys_scope>
+        <sys_update_name>sys_public_a026198d27b7d6d7bf5cff9f299731cf</sys_update_name>
+    </sys_public>
+</record_update>
